@@ -1,1 +1,1 @@
-# JoinerWE
+# roblox-auto-joiner
